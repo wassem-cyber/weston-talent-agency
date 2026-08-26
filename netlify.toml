@@ -1,0 +1,33 @@
+# Weston Talent Agency — static site, no build step.
+
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/brand-partnerships"
+  to = "/brands.html"
+  status = 301
+
+[[redirects]]
+  from = "/submissions"
+  to = "/representation.html#submissions"
+  status = 301
+
+[[redirects]]
+  from = "/about"
+  to = "/agency.html"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=(), interest-cohort=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
