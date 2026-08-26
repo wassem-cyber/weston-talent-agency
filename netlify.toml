@@ -3,6 +3,17 @@
 [build]
   publish = "."
 
+# Repo docs and tooling ship in the publish root; keep them off the public site.
+[[redirects]]
+  from = "/README.md"
+  to = "/404.html"
+  status = 404
+
+[[redirects]]
+  from = "/tools/*"
+  to = "/404.html"
+  status = 404
+
 [[redirects]]
   from = "/brand-partnerships"
   to = "/brands.html"

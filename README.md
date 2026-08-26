@@ -103,8 +103,10 @@ cold outreach from a brand-new domain with no auth records goes straight to spam
 | `careers@` | Hiring |
 | `accounts@` | Invoicing and commission statements |
 
-If you want fewer mailboxes to start, make `info@` the only real one and forward the rest
-into it as aliases. All six are just `mailto:` links; nothing breaks either way.
+**The site publishes none of these addresses.** Every route to the agency is the contact
+form, so the mailboxes cannot be harvested by scrapers and the inbox stays clean. The
+addresses only need to exist as destinations for the Netlify form notifications you set up
+above — and `info@` alone, with the rest as aliases, is enough to start.
 
 ---
 
