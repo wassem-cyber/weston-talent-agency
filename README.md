@@ -12,7 +12,7 @@ independent of the Firebase project in the rest of this repo.
   contact.html          Department emails, address, general inquiry form
   thanks.html           Form success page (both forms post here)
   404.html              Not found
-  assets/               gallery.css, site.js, favicon.svg
+  assets/               type.css, site.js, favicon.svg
   robots.txt, sitemap.xml
 netlify.toml            Netlify config (repo root) — publishes the `agency/` directory only
 ```
