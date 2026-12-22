@@ -15,52 +15,29 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Besley:wght@400;500&family=Hanken+Grotesk:wght@400;500&family=Italiana&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/gallery.css">
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Archivo:wdth,wght@125,900&family=Besley:wght@500;600&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/type.css">
 </head>
 <body>
 <div class="page">
 <header class="top">
-  <a class="mark" href="/index.html"><b>Weston Talent</b><span>SoHo &amp; Murray Hill, New York</span></a>
+  <a class="mark" href="/index.html" aria-label="Weston Talent Agency, home">Weston</a>
   <nav class="nav" aria-label="Main"><a href="/representation.html" aria-current="page">Departments</a><a href="/brands.html">Brands</a><a href="/agency.html">Agency</a><a href="/contact.html">Contact</a></nav>
 </header>
 <main>
 <section class="hero">
-  <h1>Six desks, one roster.</h1>
-  <p>A client is signed to the agency, not to a department.</p>
+  <div><h1>Six desks, one roster.</h1>
+  <p>A client is signed to the agency, not to a department.</p></div>
+  <img class="bw" src="/assets/img/guitar.jpg" alt="Musician on stage in silhouette">
 </section>
 <section class="sec" id="departments" style="padding-top:0">
-  <div class="cards">
-<div class="card" id="talent">
-<img src="/assets/img/clapper.jpg" alt="Clapperboard" loading="lazy">
-<h3>Talent</h3>
-<p>Film, television, streaming and stage. Offers, quotes and long-term career strategy.</p>
-</div>
-<div class="card" id="digital">
-<img style="object-position:12% 50%" src="/assets/img/lights.jpg" alt="Stage lights" loading="lazy">
-<h3>Digital &amp; Creator</h3>
-<p>YouTube, TikTok, Instagram, Substack and podcast. Rate cards, usage and exclusivity.</p>
-</div>
-<div class="card" id="brands">
-<img src="/assets/img/seats.jpg" alt="Red theater seats" loading="lazy">
-<h3>Brand Partnerships</h3>
-<p>Endorsements, campaigns, licensing and equity. <a href="/brands.html">Brand inquiries start here.</a></p>
-</div>
-<div class="card" id="music">
-<img src="/assets/img/turntable.jpg" alt="Record on a turntable" loading="lazy">
-<h3>Music &amp; Live</h3>
-<p>Touring, festivals, residencies and private dates. Label, sync and publishing.</p>
-</div>
-<div class="card" id="commercial">
-<img src="/assets/img/mic.jpg" alt="Vintage microphone" loading="lazy">
-<h3>Commercial &amp; Voice</h3>
-<p>National and regional spots, print, animation, audiobook and voiceover.</p>
-</div>
-<div class="card" id="speaking">
-<img src="/assets/img/typewriter.jpg" alt="Typewriter on a desk" loading="lazy">
-<h3>Speaking &amp; Publishing</h3>
-<p>Keynotes, corporate appearances, book deals and media tours.</p>
-</div>
+  <div class="tiles tiles--big">
+<div class="t1" id="talent"><b>Talent</b><span>Film, television, streaming and stage. Offers, quotes and long-term career strategy.</span></div>
+<div class="t2" id="digital"><b>Digital &amp; Creator</b><span>YouTube, TikTok, Instagram, Substack and podcast. Rate cards, usage and exclusivity.</span></div>
+<div class="t3" id="brands"><b>Brand Partnerships</b><span>Endorsements, campaigns, licensing and equity. <a href="/brands.html">Brand inquiries start here.</a></span></div>
+<div class="t4" id="music"><b>Music &amp; Live</b><span>Touring, festivals, residencies and private dates. Label, sync and publishing.</span></div>
+<div class="t5" id="commercial"><b>Commercial &amp; Voice</b><span>National and regional spots, print, animation, audiobook and voiceover.</span></div>
+<div class="t6" id="speaking"><b>Speaking &amp; Publishing</b><span>Keynotes, corporate appearances, book deals and media tours.</span></div>
   </div>
 </section>
 <section class="sec" id="submissions" style="border-top:3px dotted var(--dot)">
@@ -85,7 +62,7 @@
 </section>
 </main>
 <footer class="foot">
-  <div class="who"><b>Weston Talent</b><a class="btn" href="/contact.html#inquire">Inquire</a></div>
+  <div class="who"><b>Weston</b><span class="caps">Talent Agency, New York</span><a class="btn" href="/contact.html#inquire">Inquire</a></div>
   <address><span class="label">SoHo</span><br>379 W Broadway<br>New York, NY 10012</address>
   <address><span class="label">Murray Hill</span><br>9 East 37th Street, 6th Floor<br>New York, NY 10016</address>
 </footer>
